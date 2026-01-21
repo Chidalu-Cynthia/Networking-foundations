@@ -1,2 +1,2 @@
 # Networking-foundations
-Stimulating a logical network environment 
+Simulating a logical network environment 
