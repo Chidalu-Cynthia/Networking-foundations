@@ -3,7 +3,7 @@
 
 ## 1. Project Overview
 
-This repository documents my completion of the 17-module Cisco Networking Basics course and my practical networking exercise using Cisco Packet Tracer.
+This repository documents my practical networking exercise using Cisco Packet Tracer and my Networking Basics course.
 
 It covers foundational networking concepts, network communication, IP addressing, protocols, network devices, wireless connectivity, and basic network configuration and testing.
 
