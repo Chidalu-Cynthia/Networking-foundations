@@ -33,13 +33,22 @@ I built and configured a simple simulated network using the following components
 - Connected the desktop PC to the wireless router using a copper straight-through cable.
 - Connected the cable modem to the Internet cloud using a coaxial cable.
 
+![Complete network topology](screenshots/Complete%20network%20topology.jpg)
+
+![PC connection to the wireless router](screenshots/PC%20connection%20to%20the%20wireless%20router.jpg)
+
 ### Configuration and Testing
 
 - Enabled DHCP and verified automatic IP address assignment on the desktop PC.
+
+![DHCP-assigned IP address on the PC](screenshots/DHCP-assigned%20IP%20address%20on%20the%20PC.jpg)
+
 - Replaced the laptop's Ethernet module with a WPC300N wireless module.
 - Configured the laptop for wireless connectivity.
 - Connected the laptop to the wireless router.
 - Performed connectivity tests to examine communication within the simulated network.
+
+![Connectivity ping test results](screenshots/Connectivity%20(Ping)%20%20test%20results.jpg)
 
 This exercise provided practical exposure to wired and wireless connections, network device configuration, DHCP, and basic connectivity verification.
 
